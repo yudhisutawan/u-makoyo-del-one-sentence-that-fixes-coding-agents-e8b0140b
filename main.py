@@ -1,3 +1,5 @@
+# One-sentence entry: the output is a single fixed line, written verbatim.
+# No flags, no arguments, no branching — this file exists to carry the line.
 """One Sentence That Fixes Coding Agents.
 
 Writes the winning system-prompt line to /output/entry.txt.
@@ -24,3 +26,6 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+# End of entry: nothing runs after main() returns, and the line on disk
+# is exactly the line above — no trailing whitespace or extra newline added.
